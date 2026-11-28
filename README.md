@@ -46,6 +46,10 @@ Breast-Cancer-EDA-Dashboard/
 └── .gitignore
 ```
 
+## Dashboard Preview
+
+![Breast Cancer EDA Dashboard](Screenshot.png)
+
 ## How to Run the Project
 
 1. Clone this repository:
